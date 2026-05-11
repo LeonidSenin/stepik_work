@@ -47,8 +47,7 @@
 
 ## Контакты
 
-- **Email:** your.email@example.com
-- **Telegram:** @your_nickname
+- **Email:** leon00783@gmail.com
 - **GitHub:** [github.com/your-username](https://github.com/your-username)
 
 ---
