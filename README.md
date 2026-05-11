@@ -48,7 +48,7 @@
 ## Контакты
 
 - **Email:** leon00783@gmail.com
-- **GitHub:** [github.com/your-username](https://github.com/LeonidSenin)
+- **GitHub:** [github.com/my](https://github.com/LeonidSenin)
 
 ---
 
